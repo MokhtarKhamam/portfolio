@@ -51,7 +51,7 @@ const Projects = ({ containerVariants, itemVariants }: AnimationProps) => {
         <motion.div
           initial="hidden"
           whileInView="visible"
-          viewport={{ once: true }}
+          viewport={{ once: true, margin: "-100px" }}
           variants={{
             hidden: { opacity: 0 },
             visible: {
@@ -61,11 +61,14 @@ const Projects = ({ containerVariants, itemVariants }: AnimationProps) => {
               },
             },
           }}
-          className="grid md:grid-cols-2 gap-8"
+          className="grid md:grid-cols-2 lg:grid-cols-3 gap-8"
         >
           {projects.map((project, index) => (
             <motion.div
               key={index}
+              initial="hidden"
+              whileInView="visible"
+              viewport={{ once: true, margin: "-50px" }}
               variants={{
                 hidden: {
                   opacity: 0,

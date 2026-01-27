@@ -73,6 +73,14 @@ export const experiences = [
 
 export const projects = [
   {
+    title: "Company Website",
+    description:
+      "Company profile website",
+    tech: ["Next JS", "TypeScript"],
+    type: "link",
+    url: "https://metagate.ae/",
+  },
+  {
     title: "IoT Device Management Platform",
     description:
       "Comprehensive platform for managing IoT devices with real-time monitoring and analytics",
